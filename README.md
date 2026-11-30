@@ -386,7 +386,6 @@ The 2,000-question subset is not the full VQAv2 validation benchmark. The experi
 
 - Li et al. (2023), BLIP-2, ICML: https://proceedings.mlr.press/v202/li23q.html
 - Goyal et al. (2017), Making the V in VQA Matter, CVPR: https://openaccess.thecvf.com/content_cvpr_2017/html/Goyal_Making_the_v_CVPR_2017_paper.html
-- Efron & Tibshirani (1993), An Introduction to the Bootstrap, Chapman & Hall/CRC.
 - Salesforce LAVIS (original code): https://github.com/salesforce/LAVIS
 - Salesforce Hugging Face checkpoint: https://huggingface.co/Salesforce/blip2-flan-t5-xl
 - Hugging Face Transformers: https://huggingface.co/docs/transformers/
