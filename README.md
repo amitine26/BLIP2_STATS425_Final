@@ -384,9 +384,11 @@ The 2,000-question subset is not the full VQAv2 validation benchmark. The experi
 
 ## 10. References
 
-- Li et al. (2023), **BLIP-2**, ICML: [https://proceedings.mlr.press/v202/li23q.html](https://proceedings.mlr.press/v202/li23q.html)
-- Salesforce LAVIS (original code): [https://github.com/salesforce/LAVIS](https://github.com/salesforce/LAVIS)
-- Salesforce Hugging Face checkpoint: [https://huggingface.co/Salesforce/blip2-flan-t5-xl](https://huggingface.co/Salesforce/blip2-flan-t5-xl)
-- Hugging Face Transformers: [https://huggingface.co/docs/transformers/](https://huggingface.co/docs/transformers/)
-- VQAv2 data downloads: [https://visualqa.org/download.html](https://visualqa.org/download.html)
-- VQAv2 evaluation protocol: [https://visualqa.org/evaluation.html](https://visualqa.org/evaluation.html)
+- Li et al. (2023), BLIP-2, ICML: https://proceedings.mlr.press/v202/li23q.html
+- Goyal et al. (2017), Making the V in VQA Matter, CVPR: https://openaccess.thecvf.com/content_cvpr_2017/html/Goyal_Making_the_v_CVPR_2017_paper.html
+- Efron & Tibshirani (1993), An Introduction to the Bootstrap, Chapman & Hall/CRC.
+- Salesforce LAVIS (original code): https://github.com/salesforce/LAVIS
+- Salesforce Hugging Face checkpoint: https://huggingface.co/Salesforce/blip2-flan-t5-xl
+- Hugging Face Transformers: https://huggingface.co/docs/transformers/
+- VQAv2 data downloads: https://visualqa.org/download.html
+- VQAv2 evaluation protocol: https://visualqa.org/evaluation.html
